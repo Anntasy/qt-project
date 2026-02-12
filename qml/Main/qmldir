@@ -1,0 +1,4 @@
+module Main
+typeinfo qt_textApp.qmltypes
+prefer :/qt/qml/Main/
+

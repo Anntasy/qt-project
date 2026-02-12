@@ -1,0 +1,59 @@
+{
+    "classes": [
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                }
+            ],
+            "className": "Backend",
+            "methods": [
+                {
+                    "access": "public",
+                    "name": "get_width",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "name": "get_height",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "name": "get_radius",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "w",
+                            "type": "int"
+                        },
+                        {
+                            "name": "h",
+                            "type": "int"
+                        },
+                        {
+                            "name": "r",
+                            "type": "int"
+                        }
+                    ],
+                    "name": "set_data",
+                    "returnType": "void"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "Backend",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "backend.h",
+    "outputRevision": 68
+}

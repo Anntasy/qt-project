@@ -1,0 +1,2 @@
+/usr/bin/llvm-ar-18 qc libqt_text.a CMakeFiles/qt_text.dir/qt_text_autogen/mocs_compilation.cpp.o CMakeFiles/qt_text.dir/qt_text_qmltyperegistrations.cpp.o CMakeFiles/qt_text.dir/.rcc/qmlcache/qt_text_Constants_qml.cpp.o CMakeFiles/qt_text.dir/.rcc/qmlcache/qt_text_DirectoryFontLoader_qml.cpp.o CMakeFiles/qt_text.dir/.rcc/qmlcache/qt_text_EventListModel_qml.cpp.o CMakeFiles/qt_text.dir/.rcc/qmlcache/qt_text_EventListSimulator_qml.cpp.o
+/usr/bin/llvm-ranlib-18 libqt_text.a

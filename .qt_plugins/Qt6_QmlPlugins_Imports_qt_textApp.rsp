@@ -1,0 +1,15 @@
+-rootPath
+/home/vboxuser/Desktop/cpp_projects/qt_text
+-cmake-output
+-output-file
+/home/vboxuser/Desktop/cpp_projects/qt_text/.qt_plugins/Qt6_QmlPlugins_Imports_qt_textApp.cmake
+-importPath
+/home/vboxuser/Desktop/cpp_projects/qt_text/qml/Main
+-importPath
+/home/vboxuser/Desktop/cpp_projects/qt_text/qml
+-importPath
+//lib/x86_64-linux-gnu/qt6/qml
+-qrcFiles
+/home/vboxuser/Desktop/cpp_projects/qt_text/.rcc/configuration.qrc
+/home/vboxuser/Desktop/cpp_projects/qt_text/.rcc/qmake_Main.qrc
+/home/vboxuser/Desktop/cpp_projects/qt_text/.rcc/qt_textApp_raw_qml_0.qrc
